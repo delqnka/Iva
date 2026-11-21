@@ -34,6 +34,7 @@ type SiteContentPriceItem = {
   text: string;
   serviceId: string;
   packageId?: string;
+  image?: string;
 };
 
 type PublicPackageDefinition = {
@@ -52,6 +53,8 @@ type PublicPackageDefinition = {
   service_ids?: unknown;
   serviceId?: unknown;
   service_id?: unknown;
+  imageUrl?: unknown;
+  image_url?: unknown;
   isActive?: unknown;
   is_active?: unknown;
 };
@@ -857,6 +860,7 @@ function normalizePackageDefinitions(
         serviceIds[0] ||
         normalizeString(pkg.serviceId ?? pkg.service_id) ||
         primaryServiceId;
+      const image = normalizeString(pkg.imageUrl ?? pkg.image_url);
 
       return {
         id: normalizeString(pkg.id) || `package-${index + 1}`,
@@ -866,7 +870,8 @@ function normalizePackageDefinitions(
           .filter(Boolean)
           .join(" · "),
         serviceId,
-        packageId: normalizeString(pkg.id) || undefined
+        packageId: normalizeString(pkg.id) || undefined,
+        image: image || undefined
       };
     })
     .filter(Boolean) as SiteContentPriceItem[];
@@ -1720,7 +1725,9 @@ export async function HomePage({ locale }: { locale: Locale }) {
         </div>
         <div className="pricing-grid">
           {pageContent.siteContent.pricing.items.map((item, index) => {
-            const pricingImage = pricingImages[index % pricingImages.length];
+            const pricingImage = item.image
+              ? { src: item.image, alt: `${item.name} ${pageContent.salonName}` }
+              : pricingImages[index % pricingImages.length];
             const isComingSoon = isComingSoonPricingItem(item);
             const isSingleVisit = isSingleVisitPricingItem(item, locale);
             const pricingDescription = getPricingDescription(item);
