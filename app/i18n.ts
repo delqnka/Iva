@@ -285,7 +285,7 @@ export const legalCopy = {
     terms: {
       title: "Общи условия",
       intro:
-        "Reset Body Lab Pilates & Reformer Studio се управлява от Стрива ЕООД, ЕИК 208958117. Дата на влизане в сила: 12.10.2026. Настоящите Общи условия уреждат използването на нашия уебсайт и участието Ви в нашите услуги. С достъпа до сайта или резервирането на услуга Вие се съгласявате с тези условия.",
+        "Reset Body Lab Pilates & Reformer Studio се управлява от Стрива ЕООД, ЕИК 208958117. Дата на влизане в сила: 12.10.2026. Последна промяна: 28.12.2026 (срокове за отмяна и пренасрочване). Настоящите Общи условия уреждат използването на нашия уебсайт и участието Ви в нашите услуги. С достъпа до сайта или резервирането на услуга Вие се съгласявате с тези условия.",
       sections: [
         {
           title: "1. Резервация и плащане",
@@ -295,22 +295,22 @@ export const legalCopy = {
         {
           title: "2. Политика за отмяна и възстановяване",
           body:
-            "При отмяна най-малко 24 часа преди насрочената сесия клиентът получава 100% възстановяване на сумата или възможност за пренасрочване без допълнително таксуване. При резервация с пакет или абонаментен план използваният кредит се възстановява към плана."
+            "Резервация може да бъде отменена без санкция в срока за съответния вид клас (точка 3). При отмяна в срок клиентът получава 100% възстановяване на сумата или възможност за пренасрочване без допълнително таксуване. При резервация с пакет или абонаментен план използваният кредит се възстановява към плана."
         },
         {
-          title: "3. Частично възстановяване",
+          title: "3. Срокове за отмяна",
           body:
-            "За класове между 7:30 и 13:00 ч. при отмяна между 12 и 24 часа преди сесията се възстановяват 50% от заплатената сума. За класове между 13:00 и 19:00 ч. при отмяна между 6 и 24 часа преди сесията се възстановяват 50% от заплатената сума. При резервации с пакет или абонаментен план, направени в тези срокове, кредитът не се губи и може да бъде използван отново според условията на плана."
+            "Реформър класове (Пилатес Реформър, Пилатес Реформър - Начинаещи): отмяна най-малко 24 часа преди началото на класа. Мат класове (Mat Pilates, Strong Mat, Stretch Mat): отмяна най-малко 12 часа преди началото на класа."
         },
         {
           title: "4. Късна отмяна и неявяване",
           body:
-            "За класове между 7:30 и 13:00 ч. при отмяна по-малко от 12 часа преди сесията не се дължи възстановяване на сумата. За класове между 13:00 и 19:00 ч. при отмяна по-малко от 6 часа преди сесията не се дължи възстановяване на сумата. При резервация с пакет или абонаментен план в тези случаи се отнема един кредит за посещение от плана. Неявяването за клас се третира като късна отмяна."
+            "Отмяна след срока по точка 3 се счита за късна. При късна отмяна не се дължи възстановяване на сумата, а при резервация с пакет или абонаментен план кредитът за посещението не се връща. Неявяването за клас се третира като късна отмяна."
         },
         {
           title: "5. Пренасрочване, пакети и абонаменти",
           body:
-            "Клиентите могат да пренасрочат сесията си най-малко 12 часа предварително без санкция, когато има свободни места в графика. Искания за пренасрочване, направени по-малко от 12 часа преди сесията, се считат за късна отмяна. Възстановяване за неизползвани пакетни класове е възможно в рамките на 7 дни от покупката, при условие че не са използвани сесии. При уведомление можете да заявите удължаване на валидността на план с 10 календарни дни срещу такса от 15 евро."
+            "Клиентите могат да пренасрочат сесията си без санкция в същия срок като за отмяна (точка 3) — най-малко 24 часа преди реформър клас и най-малко 12 часа преди мат клас, когато има свободни места в графика. Искания за пренасрочване след този срок се считат за късна отмяна. Възстановяване за неизползвани пакетни класове е възможно в рамките на 7 дни от покупката, при условие че не са използвани сесии. При уведомление можете да заявите удължаване на валидността на план с 10 календарни дни срещу такса от 15 евро."
         },
         {
           title: "6. Промени от страна на студиото",
@@ -431,7 +431,7 @@ export const legalCopy = {
     terms: {
       title: "Terms and conditions",
       intro:
-        "Reset Body Lab Pilates & Reformer Studio is operated by Striva EOOD, UIC 208958117. Effective date: 12.10.2026. These Terms and Conditions govern the use of our website and participation in our services. By accessing the site or booking a service, you agree to these terms.",
+        "Reset Body Lab Pilates & Reformer Studio is operated by Striva EOOD, UIC 208958117. Effective date: 12.10.2026. Last updated: 28.12.2026 (cancellation and rescheduling windows). These Terms and Conditions govern the use of our website and participation in our services. By accessing the site or booking a service, you agree to these terms.",
       sections: [
         {
           title: "1. Booking and payment",
@@ -441,22 +441,22 @@ export const legalCopy = {
         {
           title: "2. Cancellation and refund policy",
           body:
-            "If a booking is cancelled at least 24 hours before the scheduled session, the client receives a 100% refund or may reschedule without additional charge. For bookings made with a package or membership plan, the used credit is restored to the plan."
+            "A booking may be cancelled without penalty within the window for its class type (section 3). When cancelled in time, the client receives a 100% refund or may reschedule without additional charge. For bookings made with a package or membership plan, the used credit is restored to the plan."
         },
         {
-          title: "3. Partial refunds",
+          title: "3. Cancellation windows",
           body:
-            "For classes between 7:30 and 13:00, cancellations made between 12 and 24 hours before the session are eligible for a 50% refund. For classes between 13:00 and 19:00, cancellations made between 6 and 24 hours before the session are eligible for a 50% refund. For package or membership bookings cancelled within these time windows, the credit is not lost and may be used again according to the plan terms."
+            "Reformer classes (Pilates Reformer, Pilates Reformer - Beginners): cancel at least 24 hours before the class starts. Mat classes (Mat Pilates, Strong Mat, Stretch Mat): cancel at least 12 hours before the class starts."
         },
         {
           title: "4. Late cancellations and no-shows",
           body:
-            "For classes between 7:30 and 13:00, cancellations made less than 12 hours before the session are not eligible for a refund. For classes between 13:00 and 19:00, cancellations made less than 6 hours before the session are not eligible for a refund. For package or membership bookings, one visit credit is deducted from the plan in these cases. No-shows are treated as late cancellations."
+            "A cancellation made after the window in section 3 is a late cancellation. Late cancellations are not refunded, and for package or membership bookings the visit credit is not restored. No-shows are treated as late cancellations."
         },
         {
           title: "5. Rescheduling, packages, and memberships",
           body:
-            "Clients may reschedule a session at least 12 hours in advance without penalty, subject to availability. Rescheduling requests made less than 12 hours before the session are treated as late cancellations. Refunds for unused package classes are possible within 7 days of purchase, provided no sessions have been used. With prior notice, clients may request a 10-calendar-day extension of a plan's validity for a fee of 15 euros."
+            "Clients may reschedule without penalty within the same window as for cancellations (section 3) — at least 24 hours before a Reformer class and at least 12 hours before a Mat class, subject to availability. Rescheduling requests made after that window are treated as late cancellations. Refunds for unused package classes are possible within 7 days of purchase, provided no sessions have been used. With prior notice, clients may request a 10-calendar-day extension of a plan's validity for a fee of 15 euros."
         },
         {
           title: "6. Changes by the studio",
